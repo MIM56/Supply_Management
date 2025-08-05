@@ -1,0 +1,113 @@
+﻿﻿@{
+ViewData["Title"] = "Home Page";
+}
+
+<!-- Hero Section -->
+<section class="py-5 bg-gradient-primary">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 order-lg-1 mb-4 mb-lg-0">
+                <h1 class="display-4 text-white fw-bold">Welcome to Supply Management System</h1>
+                <p class="fs-5 text-white-50 mb-4">
+                    Manajemen persediaan barang dengan efisiensi tinggi menggunakan teknologi terkini.
+                </p>
+                <a href="/Login" class="btn btn-outline-primary btn-lg px-5 rounded-pill shadow-sm">Mulai Mengelola Persediaan</a>
+            </div>
+            <div class="col-lg-6 order-lg-2 text-end">
+                <img src="~/css/img/Gedung.jpg" alt="Supply Management" class="img-fluid rounded-3 shadow-lg mx-auto style=" max-width: 100%; height: auto;"">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 h-100 shadow-sm">
+                    <div class="card-body">
+                        <i class="fas fa-boxes-packing fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title fw-bold">Manajemen Barang</h5>
+                        <p class="card-text text-muted">Lacak stok, kualitas, dan tanggal kedaluwarsa barang dengan mudah.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 h-100 shadow-sm">
+                    <div class="card-body">
+                        <i class="fas fa-chart-line fa-3x text-success mb-3"></i>
+                        <h5 class="card-title fw-bold">Analisis Data</h5>
+                        <p class="card-text text-muted">Visualisasi data real-time untuk pengambilan keputusan strategis.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 h-100 shadow-sm">
+                    <div class="card-body">
+                        <i class="fas fa-users fa-3x text-danger mb-3"></i>
+                        <h5 class="card-title fw-bold">Akses Terbatas</h5>
+                        <p class="card-text text-muted">Keamanan tinggi dengan sistem role-based access control.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="fw-bold mb-4">Apa Kata Pengguna Kami?</h2>
+                <div class="carousel slide" id="testimonialsCarousel" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <p class="fs-5 text-muted">"Sistem ini sangat membantu dalam mengoptimalkan manajemen gudang kami."</p>
+                            <div class="mt-3 d-flex justify-content-center">
+                                <img src="~/css/img/irfan 1.jpg" alt="User" class="rounded-circle me-3" width="50">
+                                <div>
+                                    <h6>Mohamad Irfan Maulana</h6>
+                                    <p class="text-muted">Application Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <p class="fs-5 text-muted">"Fitur analisis datanya sangat powerful!"</p>
+                            <div class="mt-3 d-flex justify-content-center">
+                                <img src="~/css/img/Tiara (1).png" alt="User" class="rounded-circle me-3" width="50">
+                                <div>
+                                    <h6>Tiara</h6>
+                                    <p class="text-muted">Finance</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-5 bg-dark text-white">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-3">Siap Memulai?</h2>
+        <p class="lead mb-4 text-white-50">Daftar atau masuk untuk mengelola persediaan Anda!</p>
+        <a href="/Login" class="btn btn-outline-light btn-lg px-5 rounded-pill">Masuk ke Sistem</a>
+    </div>
+</section>
+
+
+<!-- Optional: Include Bootstrap JS and Font Awesome -->
+@section Scripts {
+    <script src="https://kit.fontawesome.com/your-font-awesome-key.js" crossorigin="anonymous"></script>
+}

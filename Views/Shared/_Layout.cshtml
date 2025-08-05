@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - App_Supply_Management</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/App_Supply_Management.styles.css" asp-append-version="true" />
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar">
+    <header>
+
+        <nav class="navbar navbar-expand-lg bg-white stick-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="~/css/img/abera.jpg" height="168" width="168" alt="">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark fs-4 fw-bold" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link  text-dark fs-4 fw-bold" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link  text-dark fs-4 fw-bold" href="#services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link  text-dark fs-4 fw-bold" href="#reviews">Reviews</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link  text-dark fs-4 fw-bold" href="#team">Team</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark fs-4 fw-bold" href="#contact">Contact</a>
+                        </li>
+                        <!-- </li><li class="nav-item">
+                            <a class="nav-link" href="#blog">Blog</a>
+                          </li> -->
+                    </ul>
+                    <a class="nav-link text-dark fs-4 fw-bold btn btn-outline-primary btn-lg px-5 rounded-pill" asp-area="" asp-controller="Account" asp-action="Login">Login</a>
+                </div>
+            </div>
+        </nav>
+
+
+       <!--  <nav class="navbar navbar-expand-lg bg-white stick-top">
+            <div class="container">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
+                    <img src="~/css/img/abera.jpg" height="168" width="168" alt="" />
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark fs-4 fw-bold " asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <li class="navbar-nav ms-auto">
+                            <a class="nav-link text-dark fs-4 fw-bold btn btn-outline-primary btn-lg px-5 rounded-pill" asp-area="" asp-controller="Account" asp-action="Login">Login</a>
+                        </li>
+                        <li class="navbar-nav ms-auto">
+                            <a class="nav-link text-dark fs-4 fw-bold btn btn-outline-warning btn-lg px-5 rounded-pill" asp-area="" asp-controller="Account" asp-action="Register">Register</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav> -->
+
+
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - App_Supply_Management - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

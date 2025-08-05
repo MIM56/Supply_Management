@@ -1,0 +1,51 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.18" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.18" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.18" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.18">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\css\img\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\css\img\abera-bg.png" />
+    <None Include="wwwroot\css\img\abera.jpg" />
+    <None Include="wwwroot\css\img\andre team.jpg" />
+    <None Include="wwwroot\css\img\andre.jpeg" />
+    <None Include="wwwroot\css\img\Gedung.jpg" />
+    <None Include="wwwroot\css\img\irfan 1.jpg" />
+    <None Include="wwwroot\css\img\Irfan-team.png" />
+    <None Include="wwwroot\css\img\Irfan.jpeg" />
+    <None Include="wwwroot\css\img\Irfan2.jpg" />
+    <None Include="wwwroot\css\img\irfan_1 bg.png" />
+    <None Include="wwwroot\css\img\komang team %281%29.png" />
+    <None Include="wwwroot\css\img\komang team.png" />
+    <None Include="wwwroot\css\img\login.jpg" />
+    <None Include="wwwroot\css\img\logo-bg %281%29.png" />
+    <None Include="wwwroot\css\img\logo-bg.png" />
+    <None Include="wwwroot\css\img\logo-bg.svg" />
+    <None Include="wwwroot\css\img\project 1.png" />
+    <None Include="wwwroot\css\img\project 2.png" />
+    <None Include="wwwroot\css\img\project 3.png" />
+    <None Include="wwwroot\css\img\project 4.jpg" />
+    <None Include="wwwroot\css\img\project 5.jpg" />
+    <None Include="wwwroot\css\img\project 6.png" />
+    <None Include="wwwroot\css\img\project 7.png" />
+    <None Include="wwwroot\css\img\Tiara %281%29.png" />
+    <None Include="wwwroot\css\img\Tiara.png" />
+  </ItemGroup>
+
+</Project>
